@@ -1,48 +1,48 @@
 {
   "city": "Guangzhou",
-  "updated_at": "2026-12-05 13:50:16",
+  "updated_at": "2026-12-06 13:35:47",
   "data": [
     {
-      "date": "2026-12-05",
-      "temp_max": 28.9,
-      "temp_min": 22.5,
-      "precipitation": 2.3
-    },
-    {
       "date": "2026-12-06",
-      "temp_max": 30.6,
-      "temp_min": 23.3,
-      "precipitation": 0.8
+      "temp_max": 29.9,
+      "temp_min": 23.2,
+      "precipitation": 0.1
     },
     {
       "date": "2026-12-07",
-      "temp_max": 29.6,
-      "temp_min": 24.2,
-      "precipitation": 7.5
+      "temp_max": 29.7,
+      "temp_min": 23.8,
+      "precipitation": 6.0
     },
     {
       "date": "2026-12-08",
-      "temp_max": 28.5,
-      "temp_min": 22.0,
-      "precipitation": 37.2
+      "temp_max": 27.9,
+      "temp_min": 22.8,
+      "precipitation": 16.6
     },
     {
       "date": "2026-12-09",
-      "temp_max": 23.0,
-      "temp_min": 16.0,
-      "precipitation": 19.8
+      "temp_max": 24.6,
+      "temp_min": 15.5,
+      "precipitation": 4.4
     },
     {
       "date": "2026-12-10",
-      "temp_max": 18.3,
-      "temp_min": 14.8,
-      "precipitation": 2.1
+      "temp_max": 18.1,
+      "temp_min": 13.4,
+      "precipitation": 7.2
     },
     {
       "date": "2026-12-11",
-      "temp_max": 16.8,
-      "temp_min": 13.4,
-      "precipitation": 10.8
+      "temp_max": 15.2,
+      "temp_min": 12.2,
+      "precipitation": 48.0
+    },
+    {
+      "date": "2026-12-12",
+      "temp_max": 18.1,
+      "temp_min": 14.6,
+      "precipitation": 3.6
     }
   ]
 }
